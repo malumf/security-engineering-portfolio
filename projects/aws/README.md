@@ -1,6 +1,5 @@
 # AWS Security
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/CLOUD-AWS-b91c1c?style=for-the-badge&labelColor=18181b](https://img.shields.io/badge/CLOUD-AWS-b91c1c?style=for-the-badge\&labelColor=18181b)"/>   \<img src="[https://img.shields.io/badge/FOCUS-CLOUD%20SECURITY-52525b?style=for-the-badge&labelColor=18181b](https://img.shields.io/badge/FOCUS-CLOUD%20SECURITY-52525b?style=for-the-badge\&labelColor=18181b)"/> \</p>
 
 ## 🇧🇷 Português
 
